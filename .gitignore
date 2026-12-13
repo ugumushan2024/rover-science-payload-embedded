@@ -1,0 +1,21 @@
+# PlatformIO & Build Artifacts
+.pio/
+build/
+*.bin
+*.elf
+*.hex
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+
+# KiCad Backups & Temporary Files
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+
+# OS Files
+.DS_Store
+Thumbs.db
